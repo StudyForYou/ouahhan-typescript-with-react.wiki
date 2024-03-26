@@ -28,5 +28,5 @@ const metaData: MetadataProps = {
 
 # Title
 
-> **💟** [`${metaData.chapter}장`] {metaData.description}
+> <title> 💟 [`${metaData.chapter}장`] {metaData.description} <title>
 >
