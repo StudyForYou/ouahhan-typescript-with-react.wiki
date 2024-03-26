@@ -6,6 +6,11 @@
 
 ***
 
+# Title
+
+> <title> 💟 [`${metaData.chapter}장`] {metaData.description} <title>
+>
+
 ```tsx
 type MetaDataProps {
 	author: string;
@@ -25,8 +30,3 @@ const metaData: MetadataProps = {
 	
 	const { chapter, description } = metaData;
 ```
-
-# Title
-
-> <title> 💟 [`${metaData.chapter}장`] {metaData.description} <title>
->
