@@ -55,7 +55,7 @@ const MOBILE_OS = {
 console.log(MOBILE_OS.IOS) // iOS
 ```
 
-# **❗❗❗ TypeScript에서 enum을 사용하면 Tree-shaking이 되지 않는다**
+## **❗❗❗ TypeScript에서 enum을 사용하면 Tree-shaking이 되지 않는다**
 
 `enum`은 편리한 기능이지만 TypeScript가 자체적으로 구현했기 때문에 발생하는 문제가 있다. 아래와 같이 TypeScript 코드를 작성한 경우를 예시로 살펴보자. 
 
