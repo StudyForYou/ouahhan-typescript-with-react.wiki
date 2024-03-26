@@ -13,13 +13,13 @@ const metaData: MetadataProps = {
 
 TypeScript의 `enum`을 사용하지 않는 편이 좋은 이유 :  `Tree-shaking` 의 관점을 중심으로 
 
-### **🤔Tree-shaking은 무엇인가요?**
+## **🤔Tree-shaking은 무엇인가요?**
 
 - 사용하지 않는 코드를 삭제하는 기능
     - 나무를 흔들면 죽은 잎사귀들이 떨어지는 모습에 착안해 Tree-shaking이라고 부름
 - Tree-shaking의 방법: export했지만 아무데서도 import하지 않은 모듈이나 사용하지 않는 코드를 `삭제`해서 번들 크기를 줄여 페이지가 표시되는 시간을 단축할 수 있습니다.
 
-### **🤔enum은 무엇인가요?**
+## **🤔enum은 무엇인가요?**
 
 - 열거형 변수
 - 정수를 하나로 합칠 때 편리한 기능
@@ -94,7 +94,7 @@ JavaScript에 존재하지 않는 것을 구현하기 위해 TypeScript 컴파�
 
 !https://engineering.linecorp.com/wp-content/uploads/2020/07/9fba7580-ba18-11ea-9c22-9344d1208a74-1024x512.png
 
-# **🤔 그렇다면 enum 말고 뭘 사용하지?**
+## **🤔 그렇다면 enum 말고 뭘 사용하지?**
 
 - `Union` Types를 사용하자. 아래는 예시 코드이다.(이후로 문자열을 할당한 `enum`만 소개).
 
@@ -118,7 +118,7 @@ const MOBILE_OS = {
 TypeScript 코드에서는 `MOBILE_OS` 타입을 정의한 이점을 그대로 누리면서, JavaScript로 트랜스파일해도 IIFE가 생성되지 않으므로 `Tree-shaking`을 할 수 있다.
 지금까지 JavaScript 객체로 `enum` 같은 것을 표현한 경우, 트랜스파일된 JavaScript에서도 별다른 차이 없이 유형으로 사용하는 이점을 누릴 수 있는 것도 장점이다. 
 
-### **🙃const enum은 어떤가요?**
+## **🙃const enum은 어떤가요?**
 
 - TypeScript에서 `const enum`을 사용해 보면 `enum`과 거의 같다고 느껴진다.
 - `enum`의 내용이 트랜스파일할 때 `인라인으로 확장된다`는 점이 차이점이다.
