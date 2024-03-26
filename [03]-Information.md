@@ -8,11 +8,11 @@
 
 ```tsx
 type MetaDataProps {
-	author: string;
-	createdAt: string;
-	studiedAt: string;
-	chapter: number;
-	description: string;
+	author: string; //작성자
+	createdAt: string; //문서 작성 날짜
+	studiedAt: string; //스터디 날짜
+	chapter: number; //해당 장
+	description: string; //제목이나 한줄요약, 혹은 한줄설명
 	}
 
 //예시
@@ -20,8 +20,8 @@ type MetaDataProps {
 const metadata: MetadataProps = {
 	author: "혜윤",
 	createdAt: 2024-03-27,
- 	stydiedAt: 2024-03-11,
-	capter: 3,
+ 	studiedAt: 2024-03-11,
+	chapter: 3,
 	description: "Type과 Interface는 각각 언제 사용하는 걸까?"
 	}
 ```
