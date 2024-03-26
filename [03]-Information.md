@@ -30,5 +30,5 @@ const metaData: MetadataProps = {
 	description: "Type과 Interface는 각각 언제 사용하는 걸까?"
 	}
 	
-	const { chapter, description } = metaData;
+const { chapter, description } = metaData;
 ```
