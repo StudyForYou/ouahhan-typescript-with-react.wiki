@@ -4,7 +4,6 @@
 💚질문, 논의 사항 외 정보 전달 목적의 글 
 
 ***
-***
 
 ```tsx
 type MetaDataProps {
