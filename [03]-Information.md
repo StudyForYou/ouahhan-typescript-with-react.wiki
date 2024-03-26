@@ -16,9 +16,11 @@ type MetaDataProps {
 	}
 
 //예시
+
 const metadata: MetadataProps = {
 	author: "혜윤",
 	createdAt: 2024-03-27,
+ 	stydiedAt: 2024-03-11,
 	capter: 3,
 	description: "Type과 Interface는 각각 언제 사용하는 걸까?"
 	}
