@@ -6,8 +6,6 @@
 # ✨ [[03]Information 양식](https://github.com/StudyForYou/ouahhan-typescript-with-react/wiki/%5B03%5D-Information) <br>
 
 
-          ✨💝 문서 모음 💝✨
-
 ## 🧐1장 들어가며
 
 ## 🌱 2장 타입
