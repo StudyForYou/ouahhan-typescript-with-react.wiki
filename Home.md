@@ -22,6 +22,8 @@
 
 ## 🌱 3장 고급 타입
 
+- [인덱스드 엑세스 타입 예제 오류 제보~!](https://github.com/StudyForYou/ouahhan-typescript-with-react/wiki/%F0%9F%92%9F-%5B3%EC%9E%A5%5D-%EC%9D%B8%EB%8D%B1%EC%8A%A4%EB%93%9C-%EC%97%91%EC%84%B8%EC%8A%A4-%ED%83%80%EC%9E%85-%EC%98%88%EC%A0%9C-%EC%98%A4%EB%A5%98-%EC%A0%9C%EB%B3%B4~!)
+
 ## ☘4장 타입 확장하기·좁히기
 - [타입 좁히기의 방식(타입 가드vs 타입 단언)](https://github.com/StudyForYou/ouahhan-typescript-with-react/wiki/%F0%9F%92%9F-%5B4%EC%9E%A5%5D-%ED%83%80%EC%9E%85-%EC%A2%81%ED%9E%88%EA%B8%B0%EC%9D%98-%EB%B0%A9%EC%8B%9D(%ED%83%80%EC%9E%85-%EA%B0%80%EB%93%9Cvs-%ED%83%80%EC%9E%85-%EB%8B%A8%EC%96%B8))
 
